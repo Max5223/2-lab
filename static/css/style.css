@@ -1,0 +1,144 @@
+/* Основные стили */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.hero-section {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.destination-img {
+    border-radius: 5px 5px 0 0;
+}
+
+/* Формы */
+.form-control {
+    border-radius: 8px;
+    border: 2px solid #e0e0e0;
+    padding: 10px 15px;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 0.2rem rgba(74, 144, 226, 0.25);
+}
+
+/* Кнопки */
+.btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    border: none;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(106, 17, 203, 0.3);
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .card {
+        margin-bottom: 20px;
+    }
+}
+
+/* Специфичные стили для формы */
+.input-group-text {
+    background-color: #f8f9fa;
+    border: 2px solid #e0e0e0;
+}
+
+/* Стили для темной темы */
+body.dark-theme .form-control {
+    background-color: #2d2d2d;
+    border-color: #444;
+    color: #fff;
+}
+
+body.dark-theme .input-group-text {
+    background-color: #444;
+    border-color: #555;
+    color: #fff;
+}
+/* Темная тема */
+body.dark-theme {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #e2e8f0;
+}
+
+body.dark-theme .card {
+    background: #1e293b;
+    color: #e2e8f0;
+}
+
+body.dark-theme .stat-box {
+    background: #1e293b;
+    color: #e2e8f0;
+}
+
+body.dark-theme .testimonial-card {
+    background: #1e293b;
+    color: #e2e8f0;
+    border-left: 5px solid #4cc9f0;
+}
+
+body.dark-theme .navbar-dark {
+    background: linear-gradient(135deg, #1e40af 0%, #3730a3 100%);
+}
+
+body.dark-theme .footer {
+    background: #0f172a;
+}
+
+body.dark-theme .newsletter-box {
+    background: linear-gradient(135deg, #0891b2 0%, #1e40af 100%);
+}
+
+body.dark-theme .form-control {
+    background: #334155;
+    border-color: #475569;
+    color: #e2e8f0;
+}
+
+body.dark-theme .form-control::placeholder {
+    color: #94a3b8;
+}
+
+body.dark-theme .cookie-notice {
+    background: #1e293b;
+    color: #e2e8f0;
+}
